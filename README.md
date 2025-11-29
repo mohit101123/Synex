@@ -1,0 +1,2 @@
+# Synex
+for mobile application
